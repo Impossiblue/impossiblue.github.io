@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>code vs kbd vs samp vs &#8230; output &#124; Impossiblue</title><meta name="description" content="The differences between code, kbd, samp, and output in HTML5"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Impossiblue"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" sizes="152x152" href="../../touch-icon-ipad.png"><link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="../../start-up-1536x2008.png"><link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="../../start-up-1496x2048.png"><meta name="robots" content="index, follow"><meta name="author" content="Bjørn Sortland"><link href="https://impossiblue.github.io" rel="canonical"><link href="../../css/i-v2.css" rel="stylesheet"><style>
+
+/*	START Ana Tudor (with shameful modifications) */
+
+input[type="range"] {
+	border: solid 0 transparent;
+	border-width: 0 .5em .75em;
+	border-radius: .25em;
+	padding: 0 0 1.5em;
+	width: 84%;
+	height: 4.5em;
+	font-size: 1em;
+	}
+input[type="range"], input[type="range"]::-webkit-slider-runnable-track, input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; }
+input[type="range"]::-webkit-slider-runnable-track {
+	box-sizing: border-box;
+	border-radius: .5em / .25em;
+	padding: .125em;
+	width: 19.75em;
+	height: .5em;
+	background: linear-gradient(#999, #999) content-box, linear-gradient(#efefef, #c2c2c2) border-box;
+	box-shadow: inset 0 1px 1px #fff, 0 1px 1px #999;
+	}
+input[type="range"]::-moz-range-track {
+	box-sizing: border-box;
+	border-radius: .5em / .25em;
+	padding: .125em;
+	width: 19.75em;
+	height: .5em;
+	background: linear-gradient(#999, #999) content-box, linear-gradient(#efefef, #c2c2c2) border-box;
+	box-shadow: inset 0 1px 1px #fff, 0 1px 1px #999;
+	}
+input[type="range"]::-ms-track {
+	box-sizing: border-box;
+	border: none;
+	border-radius: .5em / .25em;
+	padding: .125em;
+	width: 19.75em;
+	height: .5em;
+	color: transparent;
+	background: linear-gradient(#999, #999) content-box, linear-gradient(#efefef, #c2c2c2) border-box;
+	box-shadow: inset 0 1px 1px #fff, 0 1px 1px #999;
+	}
+input[type="range"]::-webkit-slider-thumb {
+	box-sizing: border-box;
+	margin-top: -1.625em;
+	border: solid 0 transparent;
+	border-radius: .5em;
+	border-width: 1px .3125em;
+	width: 2.25em;
+	height: 3.5em;
+	background: linear-gradient(90deg, #f5f5f5, #bbb) content-box, linear-gradient(90deg, #a9a9a7, #f7f7f7) border-box;
+	box-shadow: -.84375em 0 .84375em -.84375em #111, -.84375em 0 1.125em -.84375em #111, -.84375em 0 1.40625em -.84375em #111, -.84375em 0 1.6875em -.84375em #111, -.84375em 0 1.96875em -.84375em #111, -1.125em 0 2.25em -.84375em #111;
+	cursor: ew-resize;
+	}
+input[type="range"]::-moz-range-thumb {
+	box-sizing: border-box;
+	border: solid 0 transparent;
+	border-width: 1px .3125em;
+	border-radius: .5em;
+	width: 2.25em;
+	height: 3.5em;
+	background: linear-gradient(90deg, #f5f5f5, #bbb) content-box, linear-gradient(90deg, #a9a9a7, #f7f7f7) border-box;
+	box-shadow: -.84375em 0 .84375em -.84375em #111, -.84375em 0 1.125em -.84375em #111, -.84375em 0 1.40625em -.84375em #111, -.84375em 0 1.6875em -.84375em #111, -.84375em 0 1.96875em -.84375em #111, -1.125em 0 2.25em -.84375em #111;
+	cursor: ew-resize;
+	}
+input[type="range"]::-ms-thumb {
+	box-sizing: border-box;
+	border: solid 0 transparent;
+	border-width: 1px .3125em;
+	border-radius: .5em;
+	width: 2.25em;
+	height: 3.5em;
+	background: linear-gradient(90deg, #f5f5f5, #bbb) content-box, linear-gradient(90deg, #a9a9a7, #f7f7f7) border-box;
+	box-shadow: -.84375em 0 .84375em -.84375em #111, -.84375em 0 1.125em -.84375em #111, -.84375em 0 1.40625em -.84375em #111, -.84375em 0 1.6875em -.84375em #111, -.84375em 0 1.96875em -.84375em #111, -1.125em 0 2.25em -.84375em #111;
+	cursor: ew-resize;
+	}
+input[type="range"]::-ms-fill-lower, input[type="range"]::-ms-tooltip { display: none; }
+input[type="range"]:focus {
+	box-shadow: 0 0 .25em #808080;
+	outline: none;
+	}
+
+/*	END Ana Tudor … */
+
+#output {
+	position: relative;
+	top: -2rem;
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	width: 25%;
+	color: var(--tx-2);
+	}
+#center { text-align: center; }
+#right { text-align: right; }
+h2:first-of-type, h3 ~ p { padding-top: 0; }
+code, kbd, samp { color: var(--gr); }
+
+</style></head><body>
+
+<nav>
+	<a href="../../menu.html" aria-label="Site-wide navigation" title="Menu"></a>
+</nav>
+<article>
+	<input id="ana" name="tudor" type="range" min="0" max="11" step=".1" value="0">
+	<p id="output">Volume:<span id="center"><output id="spinalTap" for="tudor"></output></span><span id="right">&#8195;</span></p>
+	<header>
+		<h1>code vs kbd vs samp vs &#8230; output</h1>
+		<time datetime="2026-12-18">18 DECEMBER 2026</time>
+	</header>
+	<div id="bodyCopy">	
+		<aside>61</aside>
+		<h2>&lt;code>&lt;/code></h2>
+		<p><strong>MDN: </strong>The &lt;code> element displays its contents styled in a fashion intended to indicate that the text is a short fragment of computer code. By default, the content text is displayed using the user agent&#8217;s default monospace font.</p>
+		<p><strong>Example:&#8195;</strong>Reset a browser&#8217;s default margin settings with the following CSS snippet: &#8195;<code>*&#160;{&#160;margin:&#160;0;&#160;}</code>
+		<h2>&lt;kbd>&lt;/kbd></h2>
+		<p><strong>MDN: </strong>The &lt;kbd> element represents user input (typically keyboard input). By default, the content text is displayed using the user agent&#8217;s default monospace font.</p>
+		<p><strong>Example:&#8195;</strong>Press &#8195;<kbd>Cmnd + R</kbd>&#8195; to reload the page.</p>
+		<h2>&lt;samp>&lt;/samp></h2>
+		<p><strong>MDN: </strong>The &lt;samp> element is used to enclose inline text which represents sample (or quoted) output from a computer program. Its contents are typically rendered using the browser&#8217;s default monospaced font (such as Courier or Lucida Console).</p>
+		<p><strong>Example:&#8195;</strong>The bomb just dropped and I got this disturbing message on my screen: &#8195;<samp>ERR_INTERNET_DISCONNECTED</samp>.&#8195;What am I to do?</p>
+		<h2>&lt;output>&lt;/output></h2>
+		<p><strong>MDN: </strong>The &lt;output> element is a container element into which a site or app can inject the results of a calculation or the outcome of a user action.</p>
+		<p>Which has nothing to do with typography but everything to do with accessibility, both visually and orally. Quoting Den Odell: &#8220;Most have never touched it. Some don&#8217;t even know it exists.&#8221; Please read his article &#8211; referenced below &#8211; for an in-depth discussion of this element.</p>
+		<p>By default, <output>text between output tags</output> will not stand out in a web page. It renders like &#8220;unstyled&#8221; text &#8211; but screen readers will read it out to whoever listens. Checking the code for the former sentence, reveals that <strong>text between output tags</strong> is actually set between code tags.</p>
+		<p>Ana Tudor, my <a href="https://codepen.io/thebabydino" target="_blank" rel="noopener noreferrer">heroine on CodePen</a>, has an exhaustive contribution to the styling of input elements. She is here and she is there. On YouTube she describes herself as: &#8220;Once a rocker, always a rocker. Mad scientist, daredevil, always immature. Oh, yeah, and just in case you couldn&#8217;t tell &#8230; I&#160;love tigers! Probably because I also have the character of one &#8230; all soft and fluffy until you meet the teeth and the claws.&#8221;</p>
+		<p>She is a frontierswoman, but not removed from the fact that many pearls are not fully endorsed elements of HTML5. As such, she reports back to <em>us</em>, the main force, the shortcomings of our user agents as of this writing (see code on CodePen).</p>
+		<p>I have disgracefully angled one of her horizontal inputs, removed a few unnecessary zeroes – and held my breath so as not to screw up the life-like slider button. (Oh, my gosh, Ana. You must be the last of the starving artist.)</p>
+		<p>As can be seen up there above the headline, the font has not been hijacked by the browser. It can be styled freely, using whatever font flavours the web site.</p>
+		<h2>So &#8230;</h2>
+		<p>As code and body copy use different fonts there will always be visual differences due to the width and x-height of characters &#8211; and the design restrictions inherent to monospace typefaces. It all boils down to semantics, however, and users with screen readers really absorb what is going on behind the scenes (if the web designer has gone that extra mile as a director).</p>
+		<h3><strong>References</strong></h3>
+		<p><a href="https://developer.mozilla.org/en-US/" target="_blank" rel="noopener noreferrer">MDN</a> (shamefully quoted)<br>
+		<a href="https://medium.com/@denodell/htmls-best-kept-secret-the-output-tag-25f48ed6888e" target="_blank" rel="noopener noreferrer">Den Odell</a><br>
+		<a href="https://codepen.io/thebabydino" target="_blank" rel="noopener noreferrer">Ana Tudor on Codepen</a><br>
+		<a href="https://www.youtube.com/anatudor" target="_blank" rel="noopener noreferrer">Ana Tudor on YouTube</a><br>
+		<a href="https://thebabydino.github.io" target="_blank" rel="noopener noreferrer">Ana Tudor at home</a></p>
+	</div>
+</article>
+<footer>EST. MMVI&#8195;&#8195;&#124;&#8195;&#8195;BJØRN SORTLAND</footer>
+
+<script>
+
+//	Based on: developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/HTML5_input_types
+
+const slider = document.getElementById("ana");
+const volume = document.getElementById("spinalTap");
+
+volume.textContent = slider.value;
+
+slider.addEventListener("input", () => {
+	volume.textContent = slider.value;
+});
+
+</script></body></html>

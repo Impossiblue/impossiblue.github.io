@@ -1,0 +1,218 @@
+/*	Bjorn Sortland | Impossiblue | 261217 */
+
+/*	'Jost' is an Owen Earl creation | Version 3.5 | indestructibletype.com/Jost.html */
+@font-face {
+	font-family: JB;
+	src: url("../fonts/Jost-Book.woff2") format("woff2");
+	}
+@font-face {
+	font-family: JBI;
+	src: url("../fonts/Jost-BookItalic.woff2") format("woff2");
+	}
+@font-face {
+	font-family: JM;
+	src: url("../fonts/Jost-Medium.woff2") format("woff2");
+	}
+@font-face {
+	font-family: JMI;
+	src: url("../fonts/Jost-MediumItalic.woff2") format("woff2");
+	}
+
+/*	'Source Code Pro' is a Paul D. Hunt creation | Version 1.026 */
+@font-face {
+	font-family: SCP;
+	src: url("../fonts/SourceCodePro-Regular.woff2") format("woff2");
+	}
+@font-face {
+	font-family: SCPI;
+	src: url("../fonts/SourceCodePro-Italic.woff2") format("woff2");
+	}
+@font-face {
+	font-family: SCPM;
+	src: url("../fonts/SourceCodePro-Medium.woff2") format("woff2");
+	}
+
+*, *::before, *::after {
+	margin: 0;
+	border: 0;
+	padding: 0;
+	list-style: none inside;
+	text-decoration: none;
+	font-weight: normal;
+	font-style: normal;
+	}
+
+h1, h2, h3 { overflow-wrap: break-word; }
+
+article, aside, footer, header, nav, selection { display: block; }
+
+:root {
+	--bg: #fffcf0;
+	--gr: #66800b;
+	--re: #af3029;
+	--tx: #100f0f;
+	--tx-2: #6f6e69;
+	--tx-3:	#b7b5ac;
+	}
+
+body {
+	margin: 0 auto;
+	padding: 0 24px;
+	max-width: 712px;
+	min-height: 100vh;
+	min-height: 100svh;
+	font-family: JB, sans-serif;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+	}
+
+nav, header, footer {
+	text-align: center;
+	line-height: 1;
+	}
+
+nav a {
+	display: inline-block;
+	position: relative;
+	margin: 24px 0;
+	border-top: 4px solid var(--tx-3);
+	border-bottom: 4px solid var(--tx-3);
+	padding: 6px 0;
+	width: 50px;
+	height: 4px;
+	background-color: transparent;
+	cursor: pointer;
+	}
+
+nav a::before {
+	display: block;
+	position: absolute;
+	top: 6px;
+	left: 0;
+	width: 50px;
+	height: 4px;
+	background-color: var(--tx-3);
+	content: "";
+	}
+
+nav a:hover { border-bottom-color: var(--tx-3); }
+
+article {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	}
+
+img { display: block; }
+
+header { padding-bottom: 48px; }
+
+h1 {
+	padding: 36px 12px 0;
+	font-size: clamp(36px,.5881rem + 7.3864vw,62px);
+	color: var(--tx);
+	}
+
+h1, header p {
+	letter-spacing: .03em;
+	line-height: 1.1;
+	}
+
+header p {
+	padding: 16px 56px 0;
+	font-size: clamp(24px,.9886rem + 2.2727vw,32px);
+	color: var(--tx-2);
+	}
+
+time, footer {
+	font-size: .75rem;
+	color: var(--tx-2);
+	letter-spacing: .4em;
+	}
+
+time {
+	display: block;
+	padding-top: 16px; }
+
+/*	h2 { font-size: 1.5rem; } /* /* W3C default | For reference only */
+/*	h3 { font-size: 1.2rem; } /* /* W3C default | For reference only */
+
+h2, h3 { padding: 1em 0 .5em; }
+
+p + p { padding-top: 1.125rem; }
+
+p, summary {
+	font-size: 1.125rem;
+	letter-spacing: .01em;
+	line-height: 1.75;
+	}
+
+summary {
+	display: block;
+	padding: 1rem 0 .5rem;
+	font-family: JM, sans-serif;
+	text-align: center;
+	cursor: pointer;
+	user-select: none;
+	}
+
+summary::marker, summary::-webkit-details-marker { color: var(--gr); }
+
+#bodyCopy {
+	position: relative;
+	margin: 0 auto;
+	max-width: 600px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	}
+
+aside {
+	position: absolute;
+	top: 8px;
+	left: -56px;
+	width: 30px;
+	height: 27px;
+	font: 14px/2 JM, monospace; /* Intentional fallback */
+	color: var(--bg);
+	text-align: center;
+	background-color: var(--re);
+	}
+
+aside::after {
+	position: absolute;
+	left: 0;
+	bottom: -30px;
+	border: 15px solid var(--re);
+	border-bottom-color: transparent;
+	width: 0;
+	height: 0;
+	content: "";
+	}
+
+cite, em, i { font-family: JBI, sans-serif; }
+
+strong { font-family: JM, sans-serif; }
+
+.jmi { font-family: JMI, sans-serif; }
+
+code, kbd, samp {
+	all: revert;
+	font-family: SCP, monospace;
+	}
+
+a { border-bottom: 1px dashed var(--tx-2); }
+
+a:link, a:visited { color: #000; }
+
+a:hover {
+	border-bottom-style: solid;
+	border-bottom-color: var(--tx);
+	color: #000;
+	}
+
+a:active { color: #000; }
+
+.imgBrdr { border: 1px solid var(--tx); }
+
+footer { padding: 48px 0 24px; }
