@@ -1,4 +1,4 @@
-/*	Bjorn Sortland | Impossiblue | 261217 */
+/*	Bjorn Sortland | Impossiblue | 261219 */
 
 /*	'Jost' is an Owen Earl creation | Version 3.5 | indestructibletype.com/Jost.html */
 @font-face {
@@ -136,7 +136,8 @@ time {
 	padding-top: 16px; }
 
 /*	h2 { font-size: 1.5rem; } /* /* W3C default | For reference only */
-/*	h3 { font-size: 1.2rem; } /* /* W3C default | For reference only */
+
+	h3 { font-size: 21px; }
 
 h2, h3 { padding: 1em 0 .5em; }
 
@@ -213,6 +214,10 @@ a:hover {
 
 a:active { color: #000; }
 
+.cntr { text-align: center; }
+
 .imgBrdr { border: 1px solid var(--tx); }
+
+.re { color: var(--re); }
 
 footer { padding: 48px 0 24px; }
