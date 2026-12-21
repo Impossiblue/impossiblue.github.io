@@ -235,4 +235,6 @@ blockquote {
 	color: var(--tx-2);
 	}
 
+.rght { text-align: right; }
+
 footer { padding: 48px 0 24px; }
