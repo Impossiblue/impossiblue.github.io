@@ -1,4 +1,4 @@
-/*	Bjorn Sortland | Impossiblue | 261224 */
+/*	Bjorn Sortland | Impossiblue | 261225 */
 
 /*	'Jost' is an Owen Earl creation | Version 3.5 | indestructibletype.com/Jost.html */
 @font-face {
@@ -62,6 +62,7 @@ body {
 	min-height: 100vh;
 	min-height: 100svh;
 	font-family: JB, sans-serif;
+	color: var(--tx);
 	-moz-osx-font-smoothing: grayscale;
 	-webkit-font-smoothing: antialiased;
 	text-rendering: optimizeLegibility;
@@ -111,7 +112,6 @@ header { padding-bottom: 48px; }
 h1 {
 	padding: 36px 12px 0;
 	font-size: clamp(36px,.5881rem + 7.3864vw,62px);
-	color: var(--tx);
 	}
 
 h1, header p {
@@ -197,22 +197,24 @@ strong { font-family: JM, sans-serif; }
 
 .jmi { font-family: JMI, sans-serif; }
 
+pre { margin: 1.125rem 0; }
+
 code, kbd, samp {
 	all: revert;
 	font-family: SCP, monospace;
 	}
 
-a { border-bottom: 1px dashed var(--tx-2); }
+a { border-bottom: 1px dashed var(--tx-3); }
 
-a:link, a:visited { color: #000; }
+a:link, a:visited { color: var(--tx); }
 
 a:hover {
 	border-bottom-style: solid;
 	border-bottom-color: var(--tx);
-	color: #000;
+	color: var(--tx);
 	}
 
-a:active { color: #000; }
+a:active { color: var(--tx); }
 
 blockquote {
 	position: relative;
@@ -228,9 +230,9 @@ blockquote {
 
 .re { color: var(--re); }
 
-#ref li { list-style: decimal outside; }
+.ref li { list-style: decimal outside; }
 
-#ref li::marker {
+.ref li::marker {
 	font-size: .8rem;
 	color: var(--tx-2);
 	}
